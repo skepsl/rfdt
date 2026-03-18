@@ -2,6 +2,7 @@
 This repository aims solely for submission suplements to IEEE CASE 2026.
 
 
+<img src="img/isaac_sim_gui.png">
 
 Our Development testbed is
 
@@ -43,5 +44,5 @@ The installation can be found in official website https://nvlabs.github.io/sionn
 5. Run the RF simulator python file
 
 ### Results
-### Digital Twin
+### RF-Robot Digital Twin as experiment testbed
 <img src="img/digital_twin.gif">
